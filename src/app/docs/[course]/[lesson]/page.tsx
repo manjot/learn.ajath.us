@@ -40,8 +40,8 @@ const lessonData: Record<string, Record<string, {
         {
           type: "image-row",
           images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=App+Pieces+Infographic", alt: "Apps have many interconnected pieces", caption: "Apps have many interconnected pieces" },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Building+Patience+Infographic", alt: "Building great software requires patience", caption: "Building great software requires patience and dedication" }
+            { src: "/images/app_pieces.png", alt: "Apps have many interconnected pieces", caption: "Apps have many interconnected pieces" },
+            { src: "/images/building_patience.png", alt: "Building great software requires patience", caption: "Building great software requires patience and dedication" }
           ]
         },
         "For decades, building software required specialized education and professional training. This meant it was a power that was limited to a select few. Today, due to rapid advancements in AI technology, creating apps is more accessible than ever. But accessible doesn't mean effortless. Like anything worth making, great software still requires patience, dedication, and craft. The difference? Now you can automate boring tasks, visualize complex data, build games, or solve problems at work - without waiting for someone else to do it for you.",
@@ -53,8 +53,8 @@ const lessonData: Record<string, Record<string, {
         {
           type: "image-row",
           images: [
-            { src: "https://placehold.co/800x500/0f172a/cbd5e1?text=Andromeda+Galaxy+App", alt: "Andromeda Galaxy", caption: "Andromeda Galaxy", subtitle: "An interactive 3D visualization that lets you explore our cosmic neighbor. Built entirely with AI assistance - no astronomy degree required." },
-            { src: "https://placehold.co/800x500/f8fafc/64748b?text=Digital+Drumz+App", alt: "Digital Drumz", caption: "Digital Drumz", subtitle: "A fully functional drum machine and sampler that runs in your browser. Create beats, layer sounds, and make music - no downloads needed." }
+            { src: "/images/andromeda_app.png", alt: "Andromeda Galaxy", caption: "Andromeda Galaxy", subtitle: "An interactive 3D visualization that lets you explore our cosmic neighbor. Built entirely with AI assistance - no astronomy degree required." },
+            { src: "/images/digital_drumz.png", alt: "Digital Drumz", caption: "Digital Drumz", subtitle: "A fully functional drum machine and sampler that runs in your browser. Create beats, layer sounds, and make music - no downloads needed." }
           ]
         },
         "The takeaway: with AI-powered development, the barrier between having an idea and building a working app has never been lower. Whether it's a creative visualization, a productivity tool, or something entirely unique to your needs, you can bring it to life without years of coding experience."
@@ -81,15 +81,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-3",
       content: [
         "Artificial Intelligence (AI) isn't just a buzzword; it's a transformative technology that is reshaping how we interact with software. At its core, AI involves training computer systems to perform tasks that typically require human intelligence, such as visual perception, speech recognition, decision-making, and translation.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=AI+Neural+Network+GIF+Placeholder",
-          alt: "AI Neural Network",
-          caption: "Neural networks process information similarly to the human brain, allowing AI to learn and adapt."
-        },
         "In the context of app development, AI acts as a collaborative partner. Large Language Models (LLMs) can generate boilerplate code, debug errors, and suggest architectural improvements. This means you can focus on the 'what' and the 'why' of your app, while the AI helps you figure out the 'how'.",
         "By leveraging AI, developers can reduce time-to-market and iterate on their ideas at unprecedented speeds. It lowers the barrier to entry, enabling non-technical founders and domain experts to participate in the software creation process."
-      ]
+      ],
+      quiz: {
+        question: "How does AI primarily assist in modern app development?",
+        options: [
+          { id: "A", text: "By completely replacing the need for human developers" },
+          { id: "B", text: "By acting as a collaborative partner to generate boilerplate code and debug errors" },
+          { id: "C", text: "By only handling visual design elements" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "AI acts as a collaborative partner, handling repetitive tasks like boilerplate code and debugging, allowing the developer to focus on high-level logic and user experience."
+      }
     },
     "lesson-3": {
       title: "What is vibe coding?",
@@ -102,16 +106,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-4",
       content: [
         "Vibe coding is a modern approach to software development where the focus shifts from writing exact syntax to expressing intent. Instead of worrying about missing semicolons or exact API methods, you communicate your desired outcome to an AI, and it generates the necessary code.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Traditional+Coding+Infographic", alt: "Traditional Coding", caption: "Traditional Coding", subtitle: "Focus on syntax, compiling, and manual debugging." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Vibe+Coding+Infographic", alt: "Vibe Coding", caption: "Vibe Coding", subtitle: "Focus on logic, user experience, and rapid iteration with AI." }
-          ]
-        },
         "This paradigm allows you to stay in a state of flow. You describe the 'vibe' or the 'feel' of a feature, and the AI handles the implementation details. It's a highly iterative and conversational way to build products, making software development feel more like directing a team rather than laying every brick yourself.",
         "Embracing vibe coding means learning to write clear, descriptive prompts and iterating based on the AI's output. It's about combining human creativity with machine efficiency to build better applications faster."
-      ]
+      ],
+      quiz: {
+        question: "What is the primary focus of 'vibe coding'?",
+        options: [
+          { id: "A", text: "Writing perfect syntax and avoiding runtime errors manually" },
+          { id: "B", text: "Expressing your intent and desired outcome to an AI to generate code" },
+          { id: "C", text: "Creating the visual vibe and color palette of an application" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Vibe coding shifts the developer's focus from writing exact syntax to clearly expressing intent and logic to an AI, which then handles the implementation."
+      }
     },
     "lesson-4": {
       title: "Your first app",
@@ -124,15 +131,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-5",
       content: [
         "Now that you understand the concepts, it's time to build! Your first app shouldn't be the next Facebook; it should be a simple, scoped project that solves a tiny problem. A popular choice is a basic To-Do list, a habit tracker, or a simple text analyzer.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=First+App+GIF+Placeholder",
-          alt: "Building the first app",
-          caption: "Watching your first app come to life is a magical moment."
-        },
         "Start by outlining the core features: what is the input, what is the process, and what is the output? Once you have a clear picture, prompt the AI to generate the basic structure. Don't worry if it's not perfect on the first try. The key is to run the code, identify errors, and ask the AI to fix them.",
         "Building your first app is a milestone. It demystifies the software creation process and proves that with the right tools and a clear idea, you are fully capable of becoming a creator, not just a consumer, of software."
-      ]
+      ],
+      quiz: {
+        question: "What is the recommended approach when building your first app?",
+        options: [
+          { id: "A", text: "Start with a complex, multi-featured social network" },
+          { id: "B", text: "Build a simple, scoped project that solves a tiny problem" },
+          { id: "C", text: "Spend weeks designing the logo before writing any code" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Starting with a simple, scoped project allows you to quickly learn the process, overcome initial hurdles, and experience the satisfaction of shipping a working product."
+      }
     },
     "lesson-5": {
       title: "What makes an idea buildable?",
@@ -145,16 +156,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-6",
       content: [
         "Not all ideas are created equal when it comes to AI-assisted development. A 'buildable' idea is one that is specific, scoped, and relies on established patterns rather than cutting-edge research.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Vague+Idea+Infographic", alt: "Vague Idea", caption: "Vague Idea", subtitle: "Hard for AI to interpret; leads to generic or non-functional code." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Buildable+Idea+Infographic", alt: "Buildable Idea", caption: "Buildable Idea", subtitle: "Clear constraints, specific features, and defined user flows." }
-          ]
-        },
         "When evaluating an idea, ask yourself: Can I describe this in a few simple sentences? Are there existing examples of this type of software? Does it solve a real problem for a specific user? If the answer is yes, you have a solid foundation.",
         "If your idea is too broad (e.g., 'A social network for dogs'), break it down into the smallest testable unit (e.g., 'A single page app where users can upload a photo of their dog and rate others out of 10'). This makes it manageable for both you and the AI."
-      ]
+      ],
+      quiz: {
+        question: "Which of the following is a characteristic of a 'buildable' idea?",
+        options: [
+          { id: "A", text: "It requires cutting-edge, untested research" },
+          { id: "B", text: "It is broad and attempts to solve many problems at once" },
+          { id: "C", text: "It relies on established patterns and is specific and scoped" }
+        ],
+        correctAnswerIds: ["C"],
+        explanation: "Buildable ideas rely on established software patterns, which AI models are heavily trained on, and they are scoped narrowly enough to be completed successfully."
+      }
     },
     "lesson-6": {
       title: "Scope your next project",
@@ -167,15 +181,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-7",
       content: [
         "Scope creep is the enemy of shipped projects. Scoping involves defining exactly what your app will do in its first version (v1) and, more importantly, what it will NOT do. This laser focus ensures you actually finish what you start.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=Project+Scoping+GIF+Placeholder",
-          alt: "Project Scoping",
-          caption: "A well-scoped project keeps you focused on the core value proposition."
-        },
         "A great tool for scoping is the 'Must-Have vs. Nice-to-Have' list. Must-haves are the features without which the app is useless. Nice-to-haves are features that improve the experience but can wait for v2.",
         "When prompting AI, feed it your scope document. This provides context and prevents the AI from generating overly complex code that tries to account for edge cases you don't even need yet. Start small, ship early, and iterate based on feedback."
-      ]
+      ],
+      quiz: {
+        question: "What is the main benefit of strictly scoping your project's first version (v1)?",
+        options: [
+          { id: "A", text: "It ensures you include every possible feature the user might want" },
+          { id: "B", text: "It prevents scope creep and ensures you actually finish and ship the project" },
+          { id: "C", text: "It makes the codebase more complex and impressive" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Strict scoping prevents 'scope creep'—the continuous addition of features—which is the most common reason projects are abandoned before they are shipped."
+      }
     },
     "lesson-7": {
       title: "Build your idea",
@@ -187,16 +205,19 @@ const lessonData: Record<string, Record<string, {
       prev: "/docs/ai-foundations/lesson-6",
       content: [
         "This is it—the culmination of the AI Foundations course. It's time to take your scoped idea and build it out entirely. Remember the principles of vibe coding: focus on intent, iterate rapidly, and let the AI handle the boilerplate.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Building+Phase+1+Infographic", alt: "Building Phase 1", caption: "Initial Structure", subtitle: "Getting the core layout and routing working." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Building+Phase+2+Infographic", alt: "Building Phase 2", caption: "Adding Logic", subtitle: "Implementing state management and backend connections." }
-          ]
-        },
         "During this phase, you will inevitably encounter bugs. Don't panic. Debugging with AI is a superpower. Copy the error message, paste it into your AI assistant, and ask for an explanation and a fix. This interactive debugging is one of the fastest ways to learn.",
         "Once your app is functional, take a moment to refine the UI/UX. Ask the AI to 'make it look modern' or 'improve the color scheme'. Finally, prepare for deployment. You've gone from an idea to a working product—congratulations!"
-      ]
+      ],
+      quiz: {
+        question: "What is the recommended approach when you encounter bugs during development?",
+        options: [
+          { id: "A", text: "Panic and start the project over from scratch" },
+          { id: "B", text: "Copy the error message and ask the AI assistant for an explanation and a fix" },
+          { id: "C", text: "Ignore the error and hope it goes away in production" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "AI is exceptionally good at debugging. Providing the exact error message to the AI allows it to quickly identify the issue and propose a solution, accelerating the learning process."
+      }
     }
   },
   "enterprise-foundations": {
@@ -210,15 +231,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/enterprise-foundations/lesson-2",
       content: [
         "In a traditional enterprise workflow, the handoff between design and engineering is often a bottleneck. Designers create beautiful mockups in Figma, and engineers spend weeks translating those pixels into code. Ajath fundamentally changes this dynamic.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=Design+Handoff+GIF+Placeholder",
-          alt: "Design Handoff",
-          caption: "Ajath streamlines the design-to-code pipeline, saving weeks of development time."
-        },
         "With Ajath, designers can generate interactive, functional prototypes directly from their design intent. By bridging the gap between visual design and code generation, designers can validate user experiences with real, working software rather than static click-throughs.",
         "This empowers design teams to iterate faster, communicate intent more clearly, and ensure that the final product accurately reflects the original vision without losing nuance in translation."
-      ]
+      ],
+      quiz: {
+        question: "How does Ajath primarily benefit enterprise designers?",
+        options: [
+          { id: "A", text: "By replacing Figma with a new visual design tool" },
+          { id: "B", text: "By allowing designers to turn mockups into functional, interactive prototypes instantly" },
+          { id: "C", text: "By automatically writing marketing copy for their designs" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Ajath bridges the gap between design and engineering, allowing designers to instantly generate working prototypes from their design intent, eliminating the traditional handoff bottleneck."
+      }
     },
     "lesson-2": {
       title: "Encoding Your Design System",
@@ -231,16 +256,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/enterprise-foundations/lesson-3",
       content: [
         "A design system is the single source of truth for an enterprise's visual identity. But a design system is only as good as its implementation. Ensuring that AI generates code that adheres to your brand guidelines is crucial.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Design+Tokens+Infographic", alt: "Design Tokens", caption: "Design Tokens", subtitle: "Colors, typography, and spacing defined as variables." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Component+Library+Infographic", alt: "Component Library", caption: "Component Library", subtitle: "Reusable, pre-styled UI components ready for AI insertion." }
-          ]
-        },
         "Encoding your design system involves feeding the AI your CSS variables, Tailwind configurations, and core component structures. Once encoded, you can prompt the AI to 'build a dashboard using our enterprise theme', and it will automatically apply the correct colors, fonts, and spacing.",
         "This ensures consistency across all projects, reduces visual QA time, and allows developers to focus on business logic rather than pixel-pushing."
-      ]
+      ],
+      quiz: {
+        question: "Why is it important to encode your design system into the AI?",
+        options: [
+          { id: "A", text: "So the AI can generate random, creative color palettes" },
+          { id: "B", text: "To ensure the AI consistently generates on-brand UI code using correct tokens and components" },
+          { id: "C", text: "To make the application run faster in the browser" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Providing your CSS variables and component library to the AI ensures that all generated code automatically adheres to your enterprise's visual identity and brand guidelines."
+      }
     },
     "lesson-3": {
       title: "Ajath for Product Managers",
@@ -253,15 +281,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/enterprise-foundations/lesson-4",
       content: [
         "Product Managers are responsible for the 'what' and the 'why', but are often blocked by the 'how'. When engineering resources are tight, internal tools or quick prototypes get deprioritized. Ajath gives PMs the power to unblock themselves.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=PM+Prototyping+GIF+Placeholder",
-          alt: "PM Prototyping",
-          caption: "Product managers can spin up functional prototypes in hours, not weeks."
-        },
         "Need a quick admin panel to view user data? A custom dashboard to track specific KPIs? Or a functional prototype to test a new feature idea with stakeholders? With AI-assisted development, PMs can build these tools themselves in a matter of hours.",
         "This drastically reduces the feedback loop. Instead of writing lengthy requirement docs and waiting for a sprint, PMs can present a working v1, gather immediate feedback, and iterate rapidly, leading to better, more validated product decisions."
-      ]
+      ],
+      quiz: {
+        question: "How can Product Managers directly utilize Ajath?",
+        options: [
+          { id: "A", text: "By building internal tools and functional prototypes themselves without waiting for engineering resources" },
+          { id: "B", text: "By using it to automatically write performance reviews" },
+          { id: "C", text: "By optimizing the company's server infrastructure" }
+        ],
+        correctAnswerIds: ["A"],
+        explanation: "Ajath empowers PMs to quickly build their own internal tools, dashboards, and testable prototypes, unblocking them from engineering resource constraints."
+      }
     },
     "lesson-4": {
       title: "Managing Projects Efficiently with Parallelism",
@@ -274,16 +306,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/enterprise-foundations/lesson-5",
       content: [
         "In traditional software development, tasks are often sequential. Developer A must finish the API before Developer B can build the frontend. Parallelism, enabled by AI, breaks this bottleneck.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Sequential+Dev+Infographic", alt: "Sequential Dev", caption: "Sequential Development", subtitle: "Slow, blocking workflows." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Parallel+Dev+Infographic", alt: "Parallel Dev", caption: "Parallel Development", subtitle: "Simultaneous execution with AI agents." }
-          ]
-        },
         "With AI agents, a single engineer can orchestrate multiple tasks simultaneously. You can instruct one agent to refactor a legacy component, another to write unit tests, and a third to draft documentation—all while you focus on high-level architecture.",
         "Managing this efficiently requires clear task definition and robust code review processes. When harnessed correctly, AI parallelism can multiply a small team's output, allowing startups to operate with the velocity of large enterprises."
-      ]
+      ],
+      quiz: {
+        question: "What is 'AI parallelism' in the context of software development?",
+        options: [
+          { id: "A", text: "Writing code in two different languages at the exact same time" },
+          { id: "B", text: "Using AI agents to execute multiple development tasks (like testing, refactoring, and documentation) simultaneously" },
+          { id: "C", text: "Running the application on multiple servers" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "AI parallelism allows a single engineer to orchestrate multiple AI agents to work on different tasks at the same time, breaking the traditional sequential development bottleneck."
+      }
     },
     "lesson-5": {
       title: "Ajath for Citizen Developers",
@@ -296,15 +331,19 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/enterprise-foundations/lesson-6",
       content: [
         "Every department—HR, Finance, Marketing—has unique workflows that could benefit from custom software, but they rarely get engineering support. Citizen developers are non-technical employees who use low-code/no-code and AI tools to solve these problems themselves.",
-        {
-          type: "image",
-          src: "https://placehold.co/1200x600/e2e8f0/64748b?text=Citizen+Developer+GIF+Placeholder",
-          alt: "Citizen Developer",
-          caption: "Empowering every employee to become a builder."
-        },
         "Ajath lowers the barrier to entry so significantly that anyone who can describe a problem can generate a solution. Whether it's an automated expense approval system or a custom CRM dashboard, citizen developers can build it securely within the enterprise environment.",
         "This democratizes software creation, fostering a culture of innovation across the entire organization while reducing the IT department's backlog."
-      ]
+      ],
+      quiz: {
+        question: "Who is a 'citizen developer'?",
+        options: [
+          { id: "A", text: "A senior software engineer specializing in backend architecture" },
+          { id: "B", text: "A non-technical employee who uses AI and low-code tools to build custom software solutions for their department" },
+          { id: "C", text: "A user who beta-tests software" }
+        ],
+        correctAnswerIds: ["B"],
+        explanation: "Citizen developers are domain experts (like HR or Finance professionals) who lack traditional coding skills but use modern AI tools to build software solutions tailored to their specific needs."
+      }
     },
     "lesson-6": {
       title: "Making Sense of Your Data",
@@ -316,16 +355,19 @@ const lessonData: Record<string, Record<string, {
       prev: "/docs/enterprise-foundations/lesson-5",
       content: [
         "Enterprises generate massive amounts of data, but raw data is useless without interpretation. Traditionally, building custom data visualization dashboards required specialized data engineers and frontend developers.",
-        {
-          type: "image-row",
-          images: [
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Raw+Data+Infographic", alt: "Raw Data", caption: "Raw Data", subtitle: "Overwhelming and difficult to interpret." },
-            { src: "https://placehold.co/800x500/e2e8f0/64748b?text=Data+Visualization+Infographic", alt: "Data Visualization", caption: "Data Visualization", subtitle: "Clear, actionable insights generated by AI." }
-          ]
-        },
         "With AI, you can easily connect your database, prompt the assistant to analyze trends, and instruct it to generate interactive charts using libraries like Recharts or Chart.js. You can ask questions in plain English, and the AI will write the complex SQL queries needed to fetch the answers.",
         "This capability turns every stakeholder into a data analyst, enabling data-driven decision-making at every level of the company without waiting for weekly reports."
-      ]
+      ],
+      quiz: {
+        question: "How does AI transform enterprise data analysis?",
+        options: [
+          { id: "A", text: "By allowing stakeholders to query data and generate visualizations using plain English, bypassing the need for specialized data engineers" },
+          { id: "B", text: "By automatically deleting old data to save storage space" },
+          { id: "C", text: "By exporting all data into PDF formats automatically" }
+        ],
+        correctAnswerIds: ["A"],
+        explanation: "AI allows non-technical stakeholders to ask questions in natural language, automatically generating the complex SQL queries and frontend charts needed to extract insights from raw data."
+      }
     }
   }
 };
@@ -339,10 +381,10 @@ export async function generateMetadata({ params }: { params: Promise<{ course: s
   }
 
   return {
-    title: `${data.title} | ${data.subtitle} - Ajath Learn`,
+    title: \`\${data.title} | \${data.subtitle} - Ajath Learn\`,
     description: data.description,
     openGraph: {
-      title: `${data.title} - Ajath Learn`,
+      title: \`\${data.title} - Ajath Learn\`,
       description: data.description,
       type: 'article',
     }
@@ -460,16 +502,4 @@ export default async function LessonPage({ params }: { params: Promise<{ course:
       </div>
     </div>
   );
-}
-
-export function generateStaticParams() {
-  const params = [];
-  
-  for (const course in lessonData) {
-    for (const lesson in lessonData[course]) {
-      params.push({ course, lesson });
-    }
-  }
-  
-  return params;
 }
