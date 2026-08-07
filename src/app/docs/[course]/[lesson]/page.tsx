@@ -437,3 +437,15 @@ export default function LessonPage({ params }: { params: { course: string, lesso
     </div>
   );
 }
+
+export function generateStaticParams() {
+  const params = [];
+  
+  for (const course in lessonData) {
+    for (const lesson in lessonData[course]) {
+      params.push({ course, lesson });
+    }
+  }
+  
+  return params;
+}
