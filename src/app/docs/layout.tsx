@@ -118,9 +118,9 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
 
         {/* Bottom Actions */}
         <div className="p-4 border-t border-gray-200/50 bg-white grid grid-cols-2 gap-2">
-           <button className="bg-[#8B5CF6] hover:bg-[#7C3AED] text-white py-2 rounded-md text-[13px] font-medium transition-colors text-center">
+           <Link href="https://ajath.us/canvas" className="bg-[#8B5CF6] hover:bg-[#7C3AED] text-white py-2 rounded-md text-[13px] font-medium transition-colors text-center">
              Start building
-           </button>
+           </Link>
            <button className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 py-2 rounded-md text-[13px] font-medium transition-colors text-center">
              Docs
            </button>

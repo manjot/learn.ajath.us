@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { PlayCircle, Clock, BookOpen, Share2, Clock4 } from "lucide-react";
+import { BookOpen, Clock } from "lucide-react";
+import RandomVideo from "@/components/RandomVideo";
 
 export default function Home() {
   return (
@@ -16,42 +17,7 @@ export default function Home() {
 
       {/* Featured Video Component Placeholder */}
       <div className="w-full max-w-4xl bg-gray-50 rounded-xl overflow-hidden shadow-sm border border-gray-100 mb-16 relative">
-        <div className="aspect-video relative bg-gradient-to-br from-fuchsia-500 via-purple-500 to-indigo-600 flex items-center justify-center">
-           <div className="absolute top-4 left-4 flex items-center gap-2">
-             <div className="flex gap-[2px] bg-white p-1 rounded">
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
-             </div>
-             <span className="text-white font-medium text-lg drop-shadow-md">Welcome to Ajath Learn</span>
-           </div>
-           
-           <h2 className="text-7xl font-bold text-[#0F172A] z-10 text-center tracking-tight drop-shadow-sm">Ajath Learn</h2>
-           
-           {/* Fake Youtube play button */}
-           <div className="absolute cursor-pointer hover:scale-105 transition-transform z-20">
-             <div className="w-16 h-12 bg-red-600 rounded-xl flex items-center justify-center">
-               <div className="w-0 h-0 border-t-8 border-t-transparent border-l-[14px] border-l-white border-b-8 border-b-transparent ml-1"></div>
-             </div>
-           </div>
-
-           {/* Fake controls bottom */}
-           <div className="absolute bottom-4 left-4 flex gap-2">
-              <button className="bg-black/30 hover:bg-black/40 backdrop-blur text-white p-2 rounded-full transition-colors">
-                <Share2 className="w-5 h-5" />
-              </button>
-              <button className="bg-black/30 hover:bg-black/40 backdrop-blur text-white p-2 rounded-full transition-colors flex items-center gap-1 px-3">
-                <Clock4 className="w-4 h-4" />
-                <span className="text-sm font-medium">Watch Later</span>
-              </button>
-           </div>
-           
-           <div className="absolute bottom-4 right-4">
-             <button className="bg-black/30 hover:bg-black/40 backdrop-blur text-white px-3 py-1.5 rounded-full text-sm font-medium transition-colors">
-               Watch on YouTube
-             </button>
-           </div>
-        </div>
+        <RandomVideo />
         <div className="p-4 bg-white border-t border-gray-100">
            <p className="text-[13px] text-gray-700 font-medium">Welcome to Ajath Learn. This course teaches you everything you need to start building with AI.</p>
         </div>

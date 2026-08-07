@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Search } from 'lucide-react';
+import { SignedIn, SignedOut, UserButton, SignInButton } from "@clerk/clerk-react";
 
 export default function Header() {
   return (
@@ -28,9 +29,16 @@ export default function Header() {
         </div>
         
         {/* User Avatar */}
-        <div className="w-7 h-7 rounded-full bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center text-white text-xs font-semibold cursor-pointer">
-          A
-        </div>
+        <SignedIn>
+          <UserButton />
+        </SignedIn>
+        <SignedOut>
+          <SignInButton mode="modal">
+            <button className="bg-[#8B5CF6] hover:bg-[#7C3AED] text-white px-4 py-1.5 rounded-md text-[13px] font-medium transition-colors">
+              Sign In
+            </button>
+          </SignInButton>
+        </SignedOut>
       </div>
     </header>
   );
