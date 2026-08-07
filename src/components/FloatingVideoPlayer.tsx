@@ -53,7 +53,7 @@ export default function FloatingVideoPlayer({ videoId, title }: { videoId: strin
       <div 
         className={
           isFloating && !isClosed
-            ? "fixed top-24 right-8 w-80 aspect-video z-50 animate-in fade-in slide-in-from-bottom-4 duration-300"
+            ? "fixed top-24 right-6 w-56 aspect-video z-50 animate-in fade-in slide-in-from-bottom-4 duration-300"
             : isFloating && isClosed
             ? "hidden"
             : "absolute inset-0 w-full h-full"
