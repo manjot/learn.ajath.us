@@ -1,5 +1,8 @@
 import Link from "next/link";
 
+import CheckYourUnderstanding from "@/components/CheckYourUnderstanding";
+import FloatingVideoPlayer from "@/components/FloatingVideoPlayer";
+
 const lessonData: Record<string, Record<string, {
   title: string;
   subtitle: string;
@@ -10,6 +13,11 @@ const lessonData: Record<string, Record<string, {
   prev?: string;
   next?: string;
   content: string[];
+  quiz?: {
+    question: string;
+    options: { id: string; text: string }[];
+    correctAnswerId: string;
+  };
 }>> = {
   "ai-foundations": {
     "lesson-1": {
@@ -22,10 +30,22 @@ const lessonData: Record<string, Record<string, {
       next: "/docs/ai-foundations/lesson-2",
       content: [
         "Software is all around us. From the alarm clock that wakes us up in the morning, to the social media site that connects us to our loved ones, to the web browsers you're reading this on! An application, or app, is software designed to perform a specific task for a specific type of person.",
-        "For decades, building software required specialized education and rigorous training. But the rise of Artificial Intelligence is changing that.",
-        "With modern tools, you no longer need to write every line of code yourself. Instead, you can describe what you want, and AI helps you build it. This fundamentally shifts software development from a highly technical skill to a creative and accessible one.",
-        "Ajath makes it possible for anyone — regardless of technical background — to build, launch, and share apps. In this course, you'll learn the foundations of AI-assisted development and how to bring your own ideas to life.",
-      ]
+        "For decades, building software required specialized education and professional training. This meant it was a power that was limited to a select few. Today, due to rapid advancements in AI technology, creating apps is more accessible than ever. But accessible doesn't mean effortless. Like anything worth making, great software still requires patience, dedication, and craft. The difference? Now you can automate boring tasks, visualize complex data, build games, or solve problems at work - without waiting for someone else to do it for you.",
+        "Today, with AI, it's sometimes faster to build exactly what you need than wrestle with a tool that almost works.",
+        "You may be wondering why you should create an app at all, versus use existing tools like Google Sheets or Notion. Making your own app is useful when:",
+        "1. You want it YOUR way -- custom and specific tools built unique to you",
+        "2. You've hit the limits of existing tools",
+        "3. You want a repeatable, consistent (and maybe profitable!) solution to a recurring problem"
+      ],
+      quiz: {
+        question: "In which of the following cases might you create your own app?",
+        options: [
+          { id: "A", text: "You want to quickly take notes while at an event" },
+          { id: "B", text: "You want to make a custom language tutor based on your skill level and existing vocabulary" },
+          { id: "C", text: "You want a gamified expense tracker for you and your roommates based on your monthly costs" }
+        ],
+        correctAnswerId: "C"
+      }
     },
     "lesson-2": {
       title: "Introduction to AI",
@@ -293,16 +313,8 @@ export default async function LessonPage({ params }: { params: Promise<{ course:
         <span className="text-gray-500 text-[13px]">{data.duration}</span>
       </div>
 
-      {/* Embedded YouTube Video */}
-      <div className="w-full aspect-video rounded-xl mb-12 overflow-hidden border border-gray-200 shadow-sm">
-        <iframe
-          src={`https://www.youtube.com/embed/${data.videoId}?rel=0&modestbranding=1`}
-          title={data.title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          className="w-full h-full"
-        />
-      </div>
+      {/* Floating Embedded YouTube Video */}
+      <FloatingVideoPlayer videoId={data.videoId} title={data.title} />
 
       {/* Content */}
       <div className="prose prose-gray max-w-none text-[15px] leading-relaxed text-gray-700 space-y-4 mb-12">
@@ -310,6 +322,11 @@ export default async function LessonPage({ params }: { params: Promise<{ course:
           <p key={i}>{paragraph}</p>
         ))}
       </div>
+      
+      {/* Quiz */}
+      {data.quiz && (
+        <CheckYourUnderstanding data={data.quiz} />
+      )}
 
       {/* Prev / Next Navigation */}
       <div className="flex items-center justify-between pt-8 border-t border-gray-200">
