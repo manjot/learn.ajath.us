@@ -97,7 +97,7 @@ const lessonData: Record<string, Record<string, {
       description: "Discover 'vibe coding' – the intuitive way to build software with AI.",
       badge: "CONCEPT",
       duration: "~4 min",
-      videoId: "d2Z8fXF65V0",
+      videoId: "aOgyhUIDrgg",
       prev: "/docs/ai-foundations/lesson-2",
       next: "/docs/ai-foundations/lesson-4",
       content: [
@@ -119,7 +119,7 @@ const lessonData: Record<string, Record<string, {
       description: "Take the leap and build your very first functional application using AI tools.",
       badge: "TUTORIAL",
       duration: "~15 min",
-      videoId: "QvW61K2s0tA",
+      videoId: "liZZcCJg8fY",
       prev: "/docs/ai-foundations/lesson-3",
       next: "/docs/ai-foundations/lesson-5",
       content: [
@@ -140,7 +140,7 @@ const lessonData: Record<string, Record<string, {
       description: "Learn how to evaluate and refine your ideas so they can be effectively built with AI.",
       badge: "CONCEPT",
       duration: "~8 min",
-      videoId: "WlZ_N8C0j5M",
+      videoId: "PkiHJd87SOI",
       prev: "/docs/ai-foundations/lesson-4",
       next: "/docs/ai-foundations/lesson-6",
       content: [
@@ -162,7 +162,7 @@ const lessonData: Record<string, Record<string, {
       description: "Master the art of scoping to ensure your projects actually get finished.",
       badge: "TUTORIAL",
       duration: "~10 min",
-      videoId: "8wz1p9v8H10",
+      videoId: "ptLc-TtjAKc",
       prev: "/docs/ai-foundations/lesson-5",
       next: "/docs/ai-foundations/lesson-7",
       content: [
@@ -183,7 +183,7 @@ const lessonData: Record<string, Record<string, {
       description: "Combine everything you've learned to build, debug, and launch your own app.",
       badge: "TUTORIAL",
       duration: "~20 min",
-      videoId: "K9n5xP0rQ9M",
+      videoId: "gjYVWu5kFUE",
       prev: "/docs/ai-foundations/lesson-6",
       content: [
         "This is it—the culmination of the AI Foundations course. It's time to take your scoped idea and build it out entirely. Remember the principles of vibe coding: focus on intent, iterate rapidly, and let the AI handle the boilerplate.",
@@ -206,7 +206,7 @@ const lessonData: Record<string, Record<string, {
       description: "Discover how designers can leverage Ajath to turn mockups into functional prototypes instantly.",
       badge: "CONCEPT",
       duration: "~5 min",
-      videoId: "u9O1tO9dC0U",
+      videoId: "lrLA3abHWzg",
       next: "/docs/enterprise-foundations/lesson-2",
       content: [
         "In a traditional enterprise workflow, the handoff between design and engineering is often a bottleneck. Designers create beautiful mockups in Figma, and engineers spend weeks translating those pixels into code. Ajath fundamentally changes this dynamic.",
@@ -226,7 +226,7 @@ const lessonData: Record<string, Record<string, {
       description: "Learn how to encode your company's design system so AI generates on-brand code every time.",
       badge: "TUTORIAL",
       duration: "~12 min",
-      videoId: "mX4g0R9m0_Y",
+      videoId: "gSyGWJJWYQA",
       prev: "/docs/enterprise-foundations/lesson-1",
       next: "/docs/enterprise-foundations/lesson-3",
       content: [
@@ -248,7 +248,7 @@ const lessonData: Record<string, Record<string, {
       description: "How PMs can use AI to build internal tools, test hypotheses, and accelerate product cycles.",
       badge: "CONCEPT",
       duration: "~7 min",
-      videoId: "J3_M7a8c3jI",
+      videoId: "iNAf1FPR428",
       prev: "/docs/enterprise-foundations/lesson-2",
       next: "/docs/enterprise-foundations/lesson-4",
       content: [
@@ -269,7 +269,7 @@ const lessonData: Record<string, Record<string, {
       description: "Scale your development output by utilizing AI parallelism and autonomous agents.",
       badge: "CONCEPT",
       duration: "~9 min",
-      videoId: "1fQ7T0e3mYk",
+      videoId: "X7Ywjvkrzn8",
       prev: "/docs/enterprise-foundations/lesson-3",
       next: "/docs/enterprise-foundations/lesson-5",
       content: [
@@ -291,7 +291,7 @@ const lessonData: Record<string, Record<string, {
       description: "Empower non-technical employees to automate workflows and build custom solutions.",
       badge: "CONCEPT",
       duration: "~6 min",
-      videoId: "QvW61K2s0tA",
+      videoId: "T4L_14ZfXeQ",
       prev: "/docs/enterprise-foundations/lesson-4",
       next: "/docs/enterprise-foundations/lesson-6",
       content: [
@@ -312,7 +312,7 @@ const lessonData: Record<string, Record<string, {
       description: "Use AI to analyze, visualize, and extract actionable insights from complex enterprise data.",
       badge: "TUTORIAL",
       duration: "~14 min",
-      videoId: "WlZ_N8C0j5M",
+      videoId: "LK4rIJF-p7Q",
       prev: "/docs/enterprise-foundations/lesson-5",
       content: [
         "Enterprises generate massive amounts of data, but raw data is useless without interpretation. Traditionally, building custom data visualization dashboards required specialized data engineers and frontend developers.",
