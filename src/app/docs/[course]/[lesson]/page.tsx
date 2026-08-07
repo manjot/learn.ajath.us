@@ -381,10 +381,10 @@ export async function generateMetadata({ params }: { params: Promise<{ course: s
   }
 
   return {
-    title: \`\${data.title} | \${data.subtitle} - Ajath Learn\`,
+    title: `${data.title} | ${data.subtitle} - Ajath Learn`,
     description: data.description,
     openGraph: {
-      title: \`\${data.title} - Ajath Learn\`,
+      title: `${data.title} - Ajath Learn`,
       description: data.description,
       type: 'article',
     }
@@ -502,4 +502,16 @@ export default async function LessonPage({ params }: { params: Promise<{ course:
       </div>
     </div>
   );
+}
+
+export function generateStaticParams() {
+  const params = [];
+  
+  for (const course in lessonData) {
+    for (const lesson in lessonData[course]) {
+      params.push({ course, lesson });
+    }
+  }
+  
+  return params;
 }
