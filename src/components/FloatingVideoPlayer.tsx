@@ -53,27 +53,29 @@ export default function FloatingVideoPlayer({ videoId, title }: { videoId: strin
       <div 
         className={
           isFloating && !isClosed
-            ? "fixed top-24 right-8 w-80 aspect-video rounded-xl overflow-hidden shadow-2xl border border-gray-200 z-50 bg-black animate-in fade-in slide-in-from-bottom-4 duration-300"
+            ? "fixed top-24 right-8 w-80 aspect-video z-50 animate-in fade-in slide-in-from-bottom-4 duration-300"
             : isFloating && isClosed
             ? "hidden"
-            : "absolute inset-0 w-full h-full rounded-xl overflow-hidden shadow-sm border border-gray-200"
+            : "absolute inset-0 w-full h-full"
         }
       >
         {isFloating && !isClosed && (
           <button 
             onClick={() => setIsClosed(true)}
-            className="absolute top-2 right-2 w-7 h-7 bg-black/50 hover:bg-black/80 text-white rounded-full flex items-center justify-center z-10 transition-colors"
+            className="absolute -top-3 -right-3 w-8 h-8 bg-white border border-gray-200 shadow-md hover:bg-gray-50 text-gray-700 rounded-full flex items-center justify-center z-10 transition-colors"
           >
             <X className="w-4 h-4" />
           </button>
         )}
-        <iframe
-          src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1`}
-          title={title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          className="w-full h-full"
-        />
+        <div className="w-full h-full rounded-xl overflow-hidden shadow-2xl border border-gray-200 bg-black">
+          <iframe
+            src={`https://www.youtube.com/embed/${videoId}?rel=0&modestbranding=1`}
+            title={title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+            className="w-full h-full"
+          />
+        </div>
       </div>
     </div>
   );
