@@ -239,8 +239,27 @@ export function generateStaticParams() {
   return params;
 }
 
-export default function LessonPage({ params }: { params: { course: string; lesson: string } }) {
-  const { course, lesson } = params;
+export async function generateMetadata({ params }: { params: Promise<{ course: string; lesson: string }> }) {
+  const { course, lesson } = await params;
+  const data = lessonData[course]?.[lesson];
+  
+  if (!data) {
+    return { title: 'Lesson Not Found - Ajath Learn' };
+  }
+
+  return {
+    title: `${data.title} | ${data.subtitle} - Ajath Learn`,
+    description: data.description,
+    openGraph: {
+      title: `${data.title} - Ajath Learn`,
+      description: data.description,
+      type: 'article',
+    }
+  };
+}
+
+export default async function LessonPage({ params }: { params: Promise<{ course: string; lesson: string }> }) {
+  const { course, lesson } = await params;
   const data = lessonData[course]?.[lesson];
 
   if (!data) {
