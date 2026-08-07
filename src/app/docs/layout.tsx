@@ -30,9 +30,9 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
   ];
 
   return (
-    <div className="flex flex-1 overflow-hidden h-[calc(100vh-56px)]">
+    <div className="flex">
       {/* Sidebar */}
-      <aside className="w-72 border-r border-gray-200/50 bg-[#FAFAFA] flex flex-col overflow-hidden hidden md:flex">
+      <aside className="w-72 border-r border-gray-200/50 bg-[#FAFAFA] flex-col hidden md:flex sticky top-14 h-[calc(100vh-56px)] overflow-hidden">
         <div className="p-4 border-b border-gray-200/50 flex items-center justify-between">
           <div className="relative flex-1">
             <input 
@@ -128,7 +128,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
       </aside>
 
       {/* Main Content */}
-      <main className="flex-1 overflow-y-auto bg-white">
+      <main className="flex-1 bg-white min-h-[calc(100vh-56px)]">
         {children}
       </main>
     </div>
