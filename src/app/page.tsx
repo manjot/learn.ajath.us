@@ -9,8 +9,8 @@ export default function Home() {
       <div className="text-center mb-12">
         <h1 className="text-4xl font-medium text-gray-900 mb-3">Ajath Learn</h1>
         <p className="text-[15px] text-gray-600 mb-6">Set yourself up for success on your vibe coding journey</p>
-        <button className="bg-[#8B5CF6] hover:bg-[#E05222] text-white px-6 py-2 rounded-md text-sm font-medium transition-colors">
-          Start learning
+        <button className="bg-[#8B5CF6] hover:bg-[#7C3AED] text-white px-6 py-2 rounded-md text-sm font-medium transition-colors">
+          Start building
         </button>
       </div>
 
