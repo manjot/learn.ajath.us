@@ -330,13 +330,37 @@ const lessonData: Record<string, Record<string, {
   }
 };
 
-export default function LessonPage({ params }: { params: { course: string, lesson: string } }) {
-  const data = lessonData[params.course]?.[params.lesson];
+export async function generateMetadata({ params }: { params: Promise<{ course: string; lesson: string }> }) {
+  const { course, lesson } = await params;
+  const data = lessonData[course]?.[lesson];
+  
+  if (!data) {
+    return { title: 'Lesson Not Found - Ajath Learn' };
+  }
+
+  return {
+    title: `${data.title} | ${data.subtitle} - Ajath Learn`,
+    description: data.description,
+    openGraph: {
+      title: `${data.title} - Ajath Learn`,
+      description: data.description,
+      type: 'article',
+    }
+  };
+}
+
+export default async function LessonPage({ params }: { params: Promise<{ course: string, lesson: string }> }) {
+  const { course, lesson } = await params;
+  const data = lessonData[course]?.[lesson];
 
   if (!data) {
     return (
-      <div className="flex items-center justify-center h-full">
-        <h1 className="text-2xl font-semibold text-gray-900">Lesson not found</h1>
+      <div className="max-w-3xl mx-auto px-8 py-24 text-center">
+        <h1 className="text-2xl font-semibold text-gray-900 mb-4">Lesson not found</h1>
+        <p className="text-gray-500 mb-6">This lesson doesn&apos;t exist or hasn&apos;t been published yet.</p>
+        <Link href="/docs/ai-foundations/lesson-1" className="text-[#8B5CF6] hover:underline">
+          Go to first lesson →
+        </Link>
       </div>
     );
   }
