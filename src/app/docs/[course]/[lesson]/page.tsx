@@ -16,7 +16,8 @@ const lessonData: Record<string, Record<string, {
   quiz?: {
     question: string;
     options: { id: string; text: string }[];
-    correctAnswerId: string;
+    correctAnswerIds: string[];
+    explanation?: string;
   };
 }>> = {
   "ai-foundations": {
@@ -44,7 +45,8 @@ const lessonData: Record<string, Record<string, {
           { id: "B", text: "You want to make a custom language tutor based on your skill level and existing vocabulary" },
           { id: "C", text: "You want a gamified expense tracker for you and your roommates based on your monthly costs" }
         ],
-        correctAnswerId: "C"
+        correctAnswerIds: ["B", "C"],
+        explanation: "B and C are correct because they require custom tools, you want to use them on a recurring basis, and they have specific needs that existing apps don't fully address. Taking notes at an event can be done with many existing note-taking apps."
       }
     },
     "lesson-2": {
