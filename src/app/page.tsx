@@ -9,7 +9,7 @@ export default function Home() {
       <div className="text-center mb-12">
         <h1 className="text-4xl font-medium text-gray-900 mb-3">Ajath Learn</h1>
         <p className="text-[15px] text-gray-600 mb-6">Set yourself up for success on your vibe coding journey</p>
-        <button className="bg-[#F26233] hover:bg-[#E05222] text-white px-6 py-2 rounded-md text-sm font-medium transition-colors">
+        <button className="bg-[#8B5CF6] hover:bg-[#E05222] text-white px-6 py-2 rounded-md text-sm font-medium transition-colors">
           Start learning
         </button>
       </div>
@@ -19,9 +19,9 @@ export default function Home() {
         <div className="aspect-video relative bg-gradient-to-br from-yellow-400 via-orange-500 to-red-500 flex items-center justify-center">
            <div className="absolute top-4 left-4 flex items-center gap-2">
              <div className="flex gap-[2px] bg-white p-1 rounded">
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#F26233]"></div>
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#F26233]"></div>
-               <div className="w-1.5 h-1.5 rounded-sm bg-[#F26233]"></div>
+               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
+               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
+               <div className="w-1.5 h-1.5 rounded-sm bg-[#8B5CF6]"></div>
              </div>
              <span className="text-white font-medium text-lg drop-shadow-md">Welcome to Ajath Learn</span>
            </div>

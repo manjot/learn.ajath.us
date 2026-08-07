@@ -248,7 +248,7 @@ export default function LessonPage({ params }: { params: { course: string; lesso
       <div className="max-w-3xl mx-auto px-8 py-24 text-center">
         <h1 className="text-2xl font-semibold text-gray-900 mb-4">Lesson not found</h1>
         <p className="text-gray-500 mb-6">This lesson doesn&apos;t exist or hasn&apos;t been published yet.</p>
-        <Link href="/docs/ai-foundations/lesson-1" className="text-[#F26233] hover:underline">
+        <Link href="/docs/ai-foundations/lesson-1" className="text-[#8B5CF6] hover:underline">
           Go to first lesson →
         </Link>
       </div>
@@ -300,11 +300,11 @@ export default function LessonPage({ params }: { params: { course: string; lesso
           </Link>
         ) : <div />}
         {data.next ? (
-          <Link href={data.next} className="flex items-center gap-2 text-[14px] font-medium text-[#F26233] hover:underline transition-colors">
+          <Link href={data.next} className="flex items-center gap-2 text-[14px] font-medium text-[#8B5CF6] hover:underline transition-colors">
             Next lesson →
           </Link>
         ) : (
-          <Link href="/" className="text-[14px] font-medium text-[#F26233] hover:underline">
+          <Link href="/" className="text-[14px] font-medium text-[#8B5CF6] hover:underline">
             Back to Learn ↑
           </Link>
         )}

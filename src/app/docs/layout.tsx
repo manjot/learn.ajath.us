@@ -72,7 +72,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
                       href={`/docs/ai-foundations/${lesson.slug}`}
                       className={`block px-8 py-2 text-[13px] ${
                         isActive 
-                          ? "bg-[#F1F3F5] text-gray-900 font-medium relative before:absolute before:left-4 before:top-0 before:bottom-0 before:w-0.5 before:bg-[#F26233]" 
+                          ? "bg-[#F1F3F5] text-gray-900 font-medium relative before:absolute before:left-4 before:top-0 before:bottom-0 before:w-0.5 before:bg-[#8B5CF6]" 
                           : "text-gray-600 hover:bg-gray-100/50"
                       }`}
                     >
@@ -103,7 +103,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
                       href={`/docs/enterprise-foundations/${lesson.slug}`}
                       className={`block px-8 py-2 text-[13px] ${
                         isActive 
-                          ? "bg-[#F1F3F5] text-gray-900 font-medium relative before:absolute before:left-4 before:top-0 before:bottom-0 before:w-0.5 before:bg-[#F26233]" 
+                          ? "bg-[#F1F3F5] text-gray-900 font-medium relative before:absolute before:left-4 before:top-0 before:bottom-0 before:w-0.5 before:bg-[#8B5CF6]" 
                           : "text-gray-600 hover:bg-gray-100/50"
                       }`}
                     >
@@ -118,7 +118,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
 
         {/* Bottom Actions */}
         <div className="p-4 border-t border-gray-200/50 bg-white grid grid-cols-2 gap-2">
-           <button className="bg-[#F26233] hover:bg-[#E05222] text-white py-2 rounded-md text-[13px] font-medium transition-colors text-center">
+           <button className="bg-[#8B5CF6] hover:bg-[#E05222] text-white py-2 rounded-md text-[13px] font-medium transition-colors text-center">
              Start building
            </button>
            <button className="bg-white border border-gray-200 hover:bg-gray-50 text-gray-700 py-2 rounded-md text-[13px] font-medium transition-colors text-center">
